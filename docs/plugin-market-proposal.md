@@ -84,7 +84,7 @@ vision.describe
 ## 4. 现阶段建议
 
 1. 本补丁继续以「服务端外挂 + 可选启动器页」发布（当前 v1.0.2）；
-2. 把本文作为扩展点申请材料，向 `Banan1cee/whale_girl` 提交 Issue / 讨论；
+2. 把本文作为扩展点申请材料，向 `whalegirl12/whale_girl` 提交 Issue / 讨论；
 3. 等宿主实现 A–C（D 可选）后，再按市场 `AGENTS.md` 制作独立插件、走
    `Banan1cee/whale-girl-plugins:main` 的 PR；
 4. 在此之前**不要**用“安装脚本/替换 EXE”的方式伪装成插件——这会被市场拒绝，也会破坏用户环境。
@@ -93,5 +93,5 @@ vision.describe
 
 - 插件市场 README：<https://github.com/Banan1cee/whale-girl-plugins>
 - 投稿规范：<https://github.com/Banan1cee/whale-girl-plugins/blob/main/AGENTS.md>
-- 插件作者入门：<https://github.com/Banan1cee/whale_girl/blob/main/docs/插件作者入门.md>
-- Api 3 协议：<https://github.com/Banan1cee/whale_girl/blob/main/docs/插件消息流程Api3.md>
+- 插件作者入门：<https://github.com/whalegirl12/whale_girl/blob/main/docs/插件作者入门.md>
+- Api 3 协议：<https://github.com/whalegirl12/whale_girl/blob/main/docs/插件消息流程Api3.md>

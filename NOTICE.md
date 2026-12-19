@@ -6,14 +6,14 @@
 
 - 上游项目：**鲸鲸 / Whale Girl**
 - 上游作者与指定署名方：**[@Banan1cee](https://github.com/Banan1cee)**
-- 上游地址：<https://github.com/Banan1cee/whale_girl>
+- 上游地址：<https://github.com/whalegirl12/whale_girl>
 - 本仓库：**鲸鲸补丁 / whale-girl-patch**（上游的修改版补丁）
 - 许可：**GNU Affero General Public License v3.0 only（AGPL-3.0-only）**
 
 本仓库不是鲸鲸官方发行版，而是第三方补丁。按 AGPL-3.0 与上游 NOTICE 的要求，在任何分发、镜像、
 应用内致谢或网络服务中，请保留 `LICENSE`、本 `NOTICE.md`，并注明：
 
-> 基于鲸鲸 / Whale Girl（作者 @Banan1cee，https://github.com/Banan1cee/whale_girl）修改。
+> 基于鲸鲸 / Whale Girl（作者 @Banan1cee，https://github.com/whalegirl12/whale_girl）修改。
 
 ## 2. 本补丁做了哪些修改
 
@@ -58,5 +58,5 @@ WebView2 页面。改动以 `launcher/launcher.patch` 形式提供，当前基�
 
 ## 5. 联系
 
-- 上游问题：<https://github.com/Banan1cee/whale_girl/issues>
+- 上游问题：<https://github.com/whalegirl12/whale_girl/issues>
 - 本补丁问题：请在本仓库开 Issue，并**不要**贴 API Key、聊天记录或其他敏感信息。

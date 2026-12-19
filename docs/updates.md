@@ -43,7 +43,7 @@ http://127.0.0.1:8787/patch/
 1. 拉取对应源码分支（例如 `release/4.0.8.x`），确认 `package.json` 版本；
 2. 应用 `launcher/launcher.patch`：
    ```powershell
-   git clone --branch <对应分支> https://github.com/Banan1cee/whale_girl.git whale_girl
+   git clone --branch <对应分支> https://github.com/whalegirl12/whale_girl.git whale_girl
    cd whale_girl
    git apply ..\whale-girl-patch\launcher\launcher.patch
    ```

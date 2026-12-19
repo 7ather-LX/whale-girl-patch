@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **这是补丁，不是独立软件，单独下载不能运行。**
-> 必须先安装 **鲸鲸 / Whale Girl 4.0.x**：<https://github.com/Banan1cee/whale_girl>
+> 必须先安装 **鲸鲸 / Whale Girl 4.0.x**：<https://github.com/whalegirl12/whale_girl>
 > 补丁不自带模型、微信自动化或 API Key，只给已安装的鲸鲸加两个能力。
 
 ## 这个版本做了什么
@@ -17,7 +17,7 @@
 
 ## 安装（3 步）
 
-1. 从 <https://github.com/Banan1cee/whale_girl> 安装鲸鲸 4.0.x（当前补丁适配 **4.0.8.2**），确认能正常启动、登录微信；
+1. 从 <https://github.com/whalegirl12/whale_girl> 安装鲸鲸 4.0.x（当前补丁适配 **4.0.8.2**），确认能正常启动、登录微信；
 2. 下载本 Release 的 `whale-girl-patch-v1.0.0.zip`，解压，双击 `install.cmd`
    （安装器会自动找鲸鲸目录；找不到会弹窗让你选包含 `server.js` 的文件夹）；
 3. **完全退出启动器**（托盘右键退出）再打开——左侧会多一栏「补丁」；
@@ -57,5 +57,5 @@
 
 ## 许可
 
-基于鲸鲸 / Whale Girl（作者 [@Banan1cee](https://github.com/Banan1cee)，<https://github.com/Banan1cee/whale_girl>）修改，
+基于鲸鲸 / Whale Girl（作者 [@Banan1cee](https://github.com/Banan1cee)，<https://github.com/whalegirl12/whale_girl>）修改，
 遵循 **AGPL-3.0-only**。分发或通过网络提供修改版时，请保留 `LICENSE`、`NOTICE.md` 并提供完整对应源码。

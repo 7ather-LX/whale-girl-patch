@@ -36,7 +36,7 @@ git push -u origin main --tags
 **About** 填：
 
 ```text
-鲸鲸 / Whale Girl 的外挂补丁：跨聊天记忆共享 + B站/小黑盒链接与视频阅读，装好后启动器多一栏「补丁」。必须先安装基础软件 https://github.com/Banan1cee/whale_girl
+鲸鲸 / Whale Girl 的外挂补丁：跨聊天记忆共享 + B站/小黑盒链接与视频阅读，装好后启动器多一栏「补丁」。必须先安装基础软件 https://github.com/whalegirl12/whale_girl
 ```
 
 **Topics**：`whale-girl` `wechat-bot` `llm` `memory` `bilibili` `xiaoheihe` `agpl`

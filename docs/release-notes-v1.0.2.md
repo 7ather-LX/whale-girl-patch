@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **这是补丁，不是独立软件，单独下载不能运行。**
-> 必须先安装 **鲸鲸 / Whale Girl**：<https://github.com/Banan1cee/whale_girl>
+> 必须先安装 **鲸鲸 / Whale Girl**：<https://github.com/whalegirl12/whale_girl>
 > 当前适配：**4.1.0**（最新版）。
 
 视频介绍（B站）：<https://www.bilibili.com/video/BV1bhWv6GEU2/>
@@ -10,8 +10,8 @@
 
 ## 基础软件下载与安装（必读）
 
-1. 打开鲸鲸 Release 下载页：<https://github.com/Banan1cee/whale_girl/releases/latest>
-   （项目主页：<https://github.com/Banan1cee/whale_girl>）；
+1. 打开鲸鲸 Release 下载页：<https://github.com/whalegirl12/whale_girl/releases/latest>
+   （项目主页：<https://github.com/whalegirl12/whale_girl>）；
 2. 下载 Windows 安装包（Release 里标注的 `setup.exe`）；
 3. 运行安装包，选择安装目录（例如 `D:\WhaleGirl`）并记住它；
 4. 打开启动器：配置模型 Key / 免费模型，登录微信，确认能正常聊天；
@@ -29,7 +29,7 @@
 
 ## 安装 / 更新（3 步）
 
-1. 从 <https://github.com/Banan1cee/whale_girl> 安装鲸鲸 **4.1.0**，确认能正常启动、登录微信；
+1. 从 <https://github.com/whalegirl12/whale_girl> 安装鲸鲸 **4.1.0**，确认能正常启动、登录微信；
 2. 下载本 Release 的 `whale-girl-patch-v1.0.2.zip`，解压，双击 `install.cmd`：
    - 自动找鲸鲸目录；找不到会弹窗让你选包含 `server.js` 的文件夹；
    - 最后会问 `Create desktop shortcuts ...? [Y/n]`；
@@ -71,5 +71,5 @@
 
 ## 许可
 
-基于鲸鲸 / Whale Girl（作者 [@Banan1cee](https://github.com/Banan1cee)，<https://github.com/Banan1cee/whale_girl>）修改，
+基于鲸鲸 / Whale Girl（作者 [@Banan1cee](https://github.com/Banan1cee)，<https://github.com/whalegirl12/whale_girl>）修改，
 遵循 **AGPL-3.0-only**。分发或通过网络提供修改版时，请保留 `LICENSE`、`NOTICE.md` 并提供完整对应源码。

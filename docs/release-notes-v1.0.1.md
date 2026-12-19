@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **这是补丁，不是独立软件，单独下载不能运行。**
-> 必须先安装 **鲸鲸 / Whale Girl**：<https://github.com/Banan1cee/whale_girl>
+> 必须先安装 **鲸鲸 / Whale Girl**：<https://github.com/whalegirl12/whale_girl>
 > 当前适配：**4.1.0**；旧版 4.0.8.2 请用 `v1.0.0` 的启动器构建。
 
 ## 这个版本解决什么
@@ -74,5 +74,5 @@ v1.0.1 做了两件事：
 
 ## 许可
 
-基于鲸鲸 / Whale Girl（作者 [@Banan1cee](https://github.com/Banan1cee)，<https://github.com/Banan1cee/whale_girl>）修改，
+基于鲸鲸 / Whale Girl（作者 [@Banan1cee](https://github.com/Banan1cee)，<https://github.com/whalegirl12/whale_girl>）修改，
 遵循 **AGPL-3.0-only**。分发或通过网络提供修改版时，请保留 `LICENSE`、`NOTICE.md` 并提供完整对应源码。

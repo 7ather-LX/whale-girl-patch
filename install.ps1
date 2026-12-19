@@ -2,7 +2,7 @@
 #
 # IMPORTANT: this is a PATCH, not a standalone application.
 # It only works after WhaleGirl / 鲸鲸 is installed:
-#   https://github.com/Banan1cee/whale_girl
+#   https://github.com/whalegirl12/whale_girl
 #
 # Easiest: double-click install.cmd (it calls this script).
 # Manual:
@@ -31,7 +31,7 @@ function Step([string]$Message) { Write-Host ""; Write-Host "== $Message" -Foreg
 function Fail([string]$Message) {
   Write-Host ""
   Write-Host "[ERROR] $Message" -ForegroundColor Red
-  Write-Host "Base software (required): https://github.com/Banan1cee/whale_girl"
+  Write-Host "Base software (required): https://github.com/whalegirl12/whale_girl"
   exit 1
 }
 
@@ -133,8 +133,8 @@ function New-Shortcuts([int]$Port) {
 Write-Host ""
 Write-Host "WhaleGirl patch installer" -ForegroundColor Cyan
 Write-Host "  This is a PATCH. It cannot run on its own." -ForegroundColor Yellow
-Write-Host "  Base software: WhaleGirl 4.2.0"
-Write-Host "  https://github.com/Banan1cee/whale_girl"
+Write-Host "  Base software: WhaleGirl 4.3.1"
+Write-Host "  https://github.com/whalegirl12/whale_girl"
 Write-Host ""
 
 if (-not $AppRoot) { $AppRoot = Find-AppRoot }

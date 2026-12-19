@@ -6,7 +6,7 @@
 - `launcher.patch`：相对上游源码的全部改动（新增补丁页 + 导航项 + WebView2 依赖）；
 - `version.txt`：这份二进制对应的本体版本，安装器据此决定装不装。
 
-> 上游源码：<https://github.com/Banan1cee/whale_girl>，`main` 分支，
+> 上游源码：<https://github.com/whalegirl12/whale_girl>，`main` 分支，
 > 对应 commit `8d541f430622054f84b27c7b349f11a7afeb2a8e`（4.1.0）。
 > 4.0.8.2 的构建来自 `release/4.0.8.x`，见历史版本 tag。
 
@@ -35,7 +35,7 @@
 需要 .NET 10 SDK、Windows。
 
 ```powershell
-git clone --branch main https://github.com/Banan1cee/whale_girl.git whale_girl
+git clone --branch main https://github.com/whalegirl12/whale_girl.git whale_girl
 cd whale_girl
 git apply "C:\path\to\whale-girl-patch\launcher\launcher.patch"
 

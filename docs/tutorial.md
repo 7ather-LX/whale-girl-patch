@@ -1,7 +1,7 @@
 # 图文安装教程
 
 > 先看这一句：**本补丁不能单独运行。**
-> 必须先安装 **鲸鲸 / Whale Girl 4.0.x / 4.1.0**：<https://github.com/Banan1cee/whale_girl>
+> 必须先安装 **鲸鲸 / Whale Girl 4.0.x / 4.1.0**：<https://github.com/whalegirl12/whale_girl>
 > 单独下载本仓库，双击任何文件都不会出现一个「AI 软件」——它只是给鲸鲸加功能的补丁。
 
 ---
@@ -10,7 +10,7 @@
 
 | 东西 | 说明 | 地址 |
 | --- | --- | --- |
-| 基础软件：鲸鲸 / Whale Girl 4.0.x / 4.1.0 | 带启动器、微信桥接、模型配置的完整软件 | <https://github.com/Banan1cee/whale_girl> |
+| 基础软件：鲸鲸 / Whale Girl 4.0.x / 4.1.0 | 带启动器、微信桥接、模型配置的完整软件 | <https://github.com/whalegirl12/whale_girl> |
 | 本补丁 | 跨聊天记忆 + 链接阅读 | 本仓库的 **Releases / Code → Download ZIP** |
 | Windows 10/11 | 补丁只支持 Windows | — |
 | 可选：看图模型 Key | 想让 B 站链接「看封面/画面」才需要；不配也能用 | 在鲸鲸设置里配，默认智谱有免费额度 |
@@ -24,8 +24,8 @@
 
 ## 1. 先装好基础软件（鲸鲸）
 
-1. 打开鲸鲸 Release 下载页：<https://github.com/Banan1cee/whale_girl/releases/latest>
-   （项目主页：<https://github.com/Banan1cee/whale_girl>）；
+1. 打开鲸鲸 Release 下载页：<https://github.com/whalegirl12/whale_girl/releases/latest>
+   （项目主页：<https://github.com/whalegirl12/whale_girl>）；
 2. 下载 Windows 安装包（Release 里标注的 `setup.exe`）；
 3. 运行安装包，选择安装目录（例如 `D:\WhaleGirl`），**记住这个目录**——补丁要装到同一个目录；
 4. 打开启动器，确认能：
@@ -277,4 +277,4 @@ powershell -ExecutionPolicy Bypass -File .\uninstall.ps1 -RestoreBackup
 本补丁是鲸鲸的修改版，遵循 **AGPL-3.0-only**。
 分发或通过网络提供修改版时，请保留 `LICENSE`、`NOTICE.md`，并注明：
 
-> 基于鲸鲸 / Whale Girl（作者 @Banan1cee，https://github.com/Banan1cee/whale_girl）修改。
+> 基于鲸鲸 / Whale Girl（作者 @Banan1cee，https://github.com/whalegirl12/whale_girl）修改。
