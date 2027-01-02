@@ -133,7 +133,7 @@ function New-Shortcuts([int]$Port) {
 Write-Host ""
 Write-Host "WhaleGirl patch installer" -ForegroundColor Cyan
 Write-Host "  This is a PATCH. It cannot run on its own." -ForegroundColor Yellow
-Write-Host "  Base software: WhaleGirl 4.6.4"
+Write-Host "  Base software: WhaleGirl 4.6.4.1"
 Write-Host "  https://github.com/Banan1cee/whale_girl"
 Write-Host ""
 
